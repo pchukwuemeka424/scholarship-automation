@@ -1,0 +1,15 @@
+**/node_modules
+**/dist
+**/.next
+**/.storage
+**/.venv
+**/__pycache__
+**/*.log
+**/tsconfig.tsbuildinfo
+.git
+.github
+.env
+.env.*
+!.env.example
+docs
+coverage

@@ -1,0 +1,13 @@
+packages:
+  - "apps/*"
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+  mongodb-memory-server: true
+  msgpackr-extract: true
+onlyBuiltDependencies:
+  - "@nestjs/core"
+  - msgpackr-extract
+  - mongodb-memory-server
+  - sharp
+  - unrs-resolver

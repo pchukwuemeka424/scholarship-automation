@@ -1,0 +1,12 @@
+node_modules
+.env
+.storage
+dist
+.next
+__pycache__
+.venv
+*.log
+coverage
+.DS_Store
+next-env.d.ts
+backups
